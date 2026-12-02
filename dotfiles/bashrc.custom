@@ -106,6 +106,9 @@ function checkip() {
   curl -s "ipwho.is/$1" | jq 'if has("city") then {ip,city,region,region_code,country,country_code,isp: "AS\(.connection.asn) \(.connection.isp)",postal,timezone: .timezone.id} else . end'
 }
 
+# k9s
+export K9S_CONFIG_DIR="$HOME/.config/k9s"
+
 # mise-en-place
 export PATH="$HOME/.local/share/mise/shims:$PATH"
 

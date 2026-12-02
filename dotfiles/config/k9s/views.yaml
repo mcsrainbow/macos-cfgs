@@ -1,0 +1,19 @@
+views:
+  v1/pods:
+    sortColumn: AGE:asc
+    columns:
+      - "NAME"
+      - "PF|W"
+      - "READY"
+      - "STATUS"
+      - "RESTARTS"
+      - "AGE"
+      - "CPU"
+      - "%CPU/R"
+      - "%CPU/L|W"
+      - "MEM"
+      - "%MEM/R"
+      - "%MEM/L|W"
+      - "SERVICE-ACCOUNT|W"
+      - "NODE|W"
+      - "IP|W"

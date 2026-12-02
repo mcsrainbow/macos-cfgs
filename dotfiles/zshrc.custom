@@ -51,6 +51,9 @@ ZLE_SPACE_SUFFIX_CHARS=$'|&'
 # Enable Atuin magical shell history
 eval "$(atuin init zsh --disable-up-arrow --disable-ai)"
 
+# k9s
+export K9S_CONFIG_DIR="$HOME/.config/k9s"
+
 # mise-en-place
 export PATH="$HOME/.local/share/mise/shims:$PATH"
 
