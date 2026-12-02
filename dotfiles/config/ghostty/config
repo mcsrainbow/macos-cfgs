@@ -20,11 +20,10 @@ copy-on-select = clipboard
 ## Window
 window-title-font-family = "JetBrains Maple Mono"
 window-padding-x = 10
-window-width = 180
-window-height = 60
+window-width = 150
+window-height = 40
 window-step-resize = true
 window-subtitle = working-directory
-window-save-state = always
 background-opacity = 1.00
 adjust-underline-position = 3
 confirm-close-surface = false
